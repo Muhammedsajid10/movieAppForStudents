@@ -1,0 +1,24 @@
+/* ============================================================
+   App.css — GLOBAL styles only
+============================================================ */
+
+/* ---------- CSS Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- Body ---------- */
+/* Dark Netflix background for the whole page */
+body {
+    background-color: #141414;
+    color: #e5e5e5;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+/* ---------- App Root ---------- */
+.app-root {
+    background-color: #141414;
+    min-height: 100vh;
+}

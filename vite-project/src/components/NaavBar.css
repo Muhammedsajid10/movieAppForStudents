@@ -1,0 +1,42 @@
+/* ============================================================
+   NaavBar.css — Navbar styles only
+   Used by: NaavBar.jsx
+   Rule: Only put styles here for the navbar component
+============================================================ */
+
+/* ---------- Navbar Background ---------- */
+
+/* Black semi-transparent bar at top of page */
+.netflix-nav {
+    background-color: rgba(0, 0, 0, 0.97) !important;
+    padding: 10px 0;
+    /* Thin dark bottom border */
+    border-bottom: 1px solid #222;
+}
+
+/* ---------- NETFLIX Brand Logo ---------- */
+
+/* Red bold "NETFLIX" text */
+.netflix-brand {
+    color: #E50914 !important;        /* Netflix red */
+    font-size: 1.8rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 4px !important;   /* Wide spacing like the real logo */
+    font-family: Arial, sans-serif !important;
+}
+
+/* ---------- Nav Links ---------- */
+
+/* White text links in the navbar */
+.netflix-nav-link {
+    color: #e5e5e5 !important;
+    font-size: 0.9rem !important;
+    margin-right: 6px !important;
+    /* Smooth color change on hover */
+    transition: color 0.2s ease !important;
+}
+
+/* Grey when hovered */
+.netflix-nav-link:hover {
+    color: #aaaaaa !important;
+}
